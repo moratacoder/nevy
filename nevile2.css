@@ -1,0 +1,490 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+
+}
+body {
+    overflow-x: hidden;
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.7;
+    color: var(--color-white);
+    background: var(--color-bg);
+}
+.container{
+    background:rgb(32, 26, 55);
+   width: 100%;
+    overflow: hidden;
+    padding-right: 0px;
+}
+/* #sidebarMenu{
+
+position: absolue;
+padding-top: 200px;
+z-index: 98;
+top: -118px;
+right: 00px;
+position: fixed;
+cursor: pointer; 
+ /* right: 00px; */
+  /* transition: translateX(-250px);   */
+ /* position: absolue;  */
+display: none;
+ */
+
+.sidebar1{ display: flex;
+width: 300px;
+height: 80px;
+background-color: blueviolet;
+color: aliceblue;
+justify-content: center;
+align-items: center;
+border-bottom: solid 1px rgb(128, 115, 115);
+/* display: none; */
+}
+
+#sidebarMenu {
+    position: fixed;
+    padding-top: 80px; 
+    z-index: 98;
+    top: 0;
+    right: -300px; 
+    display: flex;
+    flex-direction: column;
+    transition: right 0.3s ease;
+}
+
+#openMenu:checked ~ #sidebarMenu {
+    right: 0;
+}
+#openMenu {
+    display: none;
+}
+
+#sidebarMenu {
+    position: fixed;
+    padding-top: 80px;
+    z-index: 98;
+    top: 0;
+    right: -300px; 
+    display: flex;
+    flex-direction: column;
+    transition: right 0.3s ease;
+}
+
+/* #openMenu:checked ~ #sidebarMenu {
+    right: 0;
+} */
+
+
+ /* #openMenu:checked ~ #sidebarMenu {
+   right: 0;  
+   display: flex; 
+} */
+/* input#openMenu{
+    display: non;
+} */
+   
+.header{
+    display: flex;
+    flex-direction: row;
+    background: blueviolet;
+    height: 80px;
+    width: 100%;
+    gap: 20px;
+    padding-top: 30px;
+    color: white;
+    position: fixed;
+    z-index: 100;
+    overflow: hidden;
+}
+.header p{
+    font-size: x-large;
+}
+/* @media (max-width: 317px) {
+    .h {
+       width: 86%;
+    }
+} */
+
+@media (max-width: 650px) {
+    .head-nav p {
+        display: none;
+    }
+    #sidebarMenu{
+        width: 200px;
+    }
+    .sidebar1 p{
+        position: relative;
+        margin-right: 70px;
+    }
+}
+@media (max-width: 300px) {
+
+    #sidebarMenu{
+        width: 200px; 
+    }
+    /* .sidebar1{
+     text-align:center ;
+     justify-content: baseline;
+    } */
+}
+.head-nav p:hover{
+color: black;
+}
+.menu-icon{
+     width: 50px;
+     color: aquamarine;
+     background-color:transparent;
+     margin-bottom: 20px;
+     margin-left: 120px;
+     cursor: pointer;
+    }
+    @media (min-width: 650px) {
+    .menu-icon {
+        display: none;
+    }
+}
+    @media (max-width: 450px) {
+    .menu-icon {
+       margin-left: -30px;
+    }
+}
+
+.intro{
+    display: flex;
+    flex-direction: row;
+     background-color: rgb(17, 17, 61);
+    height:auto;
+    width: 100%;
+    position: relative;
+    justify-content: center;
+    gap: 20%;
+    padding-left:30px ;
+     padding-top: 100px;
+       padding-right:30px ;
+    }
+    @media(max-width:768px){
+        .intro{
+            flex-direction: column;
+        }
+    }
+.intro-word{
+    margin-left: 10px;
+     color: white;
+  }
+  
+.intro p{
+    padding-left: 0px ;
+    margin-left: 10px;
+}
+.image{
+    height:250px;
+    margin-right: 50px;
+  
+}
+.start-btn{
+      background: orange;
+    height: 70px;
+    width: 150px;
+    margin-top: 20px;
+    margin-left: 10px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.nevy{
+    margin-left: 10px;
+}
+.hearder p{
+
+align-items: flex-end;
+}
+.head-nav{
+    display: flex;
+    gap: 20px;
+    margin-left: 50%;
+    cursor: pointer;
+}
+.main-cont{
+    background-color: rgb(36, 36, 108);
+    width: 100%;
+    height: ;
+    display: flex;
+    margin-bottom: 0px
+};
+.sec2-intro p{
+  color: white;
+  font-size: large;
+   padding: 50px;
+}
+.learnMore-btn{
+width: 150px;
+margin-left: 30px;
+margin-top: 40px;
+height: 50px;
+border-radius: 2px;
+margin-bottom: 30px;
+cursor: pointer;
+}
+.sec2-intro{
+    padding-top:  20px;
+    padding-left: 30px;
+}
+.sec2-intro p{
+ color: aliceblue;
+}
+.sec2-intro h1{
+ color: aliceblue;
+ margin-bottom: 20px;
+}
+.card{
+     text-align: center;
+    background-color: rgb(4, 4, 104);
+    height: 300px;
+      border-radius:20px ;
+     overflow: hidden;
+      margin-left: 10px;
+       margin-right: 10px;
+       margin-bottom: 20px;
+       cursor: pointer;
+}
+.card{
+    color: white;
+}
+.cardImage p {
+ font-size: x-large;
+ font-weight: 700;
+}
+.cardImage h1{
+    margin-top: 30px;
+    margin-bottom: -30px;
+   
+}
+.card h3{
+    margin-top: 60px;
+}
+.cards-cont{
+   display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding-top: 0px;
+    margin-top: 0px;
+        background-color: rgb(36, 36, 108);
+   padding-bottom:70px ;
+}
+.card p{
+    color: white;
+    padding-top: 20px ;
+    padding-left: 10px;
+}
+.main-cont2{
+    padding-bottom: 20px;
+    width: 100%;
+}
+.question-bars{
+    background-color: rgb(30, 30, 97);
+    width: 100%;
+    text-align: center;
+    padding-top: 20px;
+}
+.question-bars h1{
+    color: white;
+}
+.cardLearnbtn{
+    height: 200px;
+}
+
+.main-cont2 h1{
+  color: white;
+ text-align: center;
+ padding-top: 30px;
+ /* padding-bottom: 30px; */
+}
+.image-cards{
+/* display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)) ; */
+gap: 10px;
+align-items: center;
+position: relative;
+justify-content: center;
+display: flex;
+flex-direction: row;
+
+}
+    @media(max-width:768px){
+        .image-cards{
+            flex-direction: column;
+        }
+    }
+
+@media (max-width:167px){
+    .cards-cont{
+        grid-template-columns: 1fr;
+    }
+}
+/* 
+
+@media (max-width:367px){
+ .image-cards {
+        grid-template-columns:1fr;
+    }
+} */
+
+@media (max-width:167px){
+ .testimonials{
+        grid-template-columns: 1fr ;
+    }
+}
+.card2s{
+     width: 300px;
+    overflow: hidden;
+    height: 700px;
+    border-radius: 2px;
+    padding: 10px;
+    padding-left: -20px;
+    background-color: rgb(46, 9, 80);
+    text-align: center;margin-left: 0px;
+    transition: transform 1.5s ease;
+}
+.card2s:hover{
+   transform: rotate(360deg);
+}
+.card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(138,43,226,0.4);
+}
+.card2s p{
+    color: white;
+    margin-top: 0px;
+    margin-right: 20px;
+    width: auto;
+    display: flex;
+}/*
+.card2 h2{
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+}*/
+.card2s {
+    color: white;
+    text-align: center;
+}
+.imagecontainer{
+    position: relative;
+      right: -36px;
+}
+.coursePic1{
+position: absolute;
+left: -48px;
+}
+.coursePic1 {
+    height:220px;
+    z-index: 10;
+}
+.card2sword h2{
+margin-top: 100px;
+display: flex;
+overflow: hidden;
+}
+.cardLearnbtn{
+ background-color: orange;
+ height: 70px;
+ width: 150px;
+ position: relative;
+ bottom: 2px;
+ border-radius: 3px;
+ margin-top: 30px;
+ bottom: 2px;
+}
+.bars{
+    height: auto;
+    width: 95%;
+    color: white;
+    background-color: blueviolet;
+    text-align: center;
+    padding-top: 30px;
+    font-size: x-large;
+    align-items: center;
+    margin-left: 20px;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+.question-bars{
+    gap: 10px;
+    overflow: hidden;
+}
+.question-bars h1{
+margin-bottom: 20px;
+}
+
+.testimonials{
+  background-color: rgb(36, 36, 108);
+width: 100%;
+}
+.testi-words{
+background-color: blueviolet;
+padding: 10px;
+position: relative;
+left: -10px;
+}
+.footer{
+     display: flex;
+     flex-direction: row column 1fr 1fr;
+    height:600px;
+    width: 100%;
+    background-color: rgb(36, 36, 108);
+
+}
+     
+    /* @media(max-width:768px){
+        .footer{
+         height: 300px;
+        } */
+       
+    @media(max-width:768px){
+        .footer{
+            flex-direction: column;
+        }
+    }
+.about{
+    margin-left: 20px;
+    border-radius: 4px;
+    overflow: hidden;
+    text-align: center;
+    color: white;
+    alignment-baseline: baseline;
+    height: 450px;
+    padding-top:050px ;
+    padding-bottom: 20px;
+}
+.about h3{
+    margin-bottom: 20px;
+
+}
+.testimonials{
+display: flex;
+gap: 20px;
+padding-left: 20px;
+}
+.testiCard{
+    width: 300px;
+    height: fit-content;
+    margin-top: 50px;
+}
+.testimg{
+    width: 100px;
+    border-radius: 50%;
+    
+}
+.id-div{
+text-align: center;
+margin-bottom: 20px;
+}
+.id-div  h4{
+color: white;
+}
+.testiCard p{
+    color: white;
+
+}
